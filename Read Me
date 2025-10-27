@@ -1,0 +1,41 @@
+Gmail Follow-Up Reminder Script
+🧠 Overview
+
+This script automatically scans your Gmail Sent Mail for messages sent more than 3 days ago that are still unread by the recipient — and flags them for follow-up.
+
+It helps you stay on top of unresponded emails by:
+✅ Adding a Gmail label “Follow-up Reminder”
+⭐ Starring the email so it appears at the top of your inbox
+🚫 Ignoring internal Gmail recipients (only external emails are tagged)
+
+⚙️ Features
+
+🔐 Authenticates securely with Gmail API using OAuth 2.0 (client2.json, token2.json)
+
+🔍 Searches your sent emails for those still unread after 3+ days
+
+🏷️ Creates or reuses the label “Follow-up Reminder” in Gmail
+
+📌 Flags emails automatically with both a star and label
+
+⚙️ Skips internal Gmail addresses to avoid clutter
+
+🧩 How It Works
+
+Authenticates your Gmail account using your local credentials.
+
+Searches for sent messages that meet all of these conditions:
+
+Sent more than 3 days ago
+
+Still unread (is:unread)
+
+Not part of chats (-in:chats)
+
+For each qualifying email:
+
+Verifies that the recipient is not a Gmail address
+
+Adds the “Follow-up Reminder” label
+
+Adds a star for quick visibility
